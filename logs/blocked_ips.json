@@ -1,0 +1,38 @@
+{
+  "198.51.100.44": {
+    "ip": "198.51.100.44",
+    "reason": "ANOMALY TCP SYN Port Scan (8 distinct ports in 30s)",
+    "severity": "HIGH",
+    "mode": "DRY_RUN",
+    "command": "netsh advfirewall firewall add rule name=CodeAlpha_NIDS_Block_198.51.100.44 dir=in action=block remoteip=198.51.100.44",
+    "blocked_at": "2026-12-29T14:13:10.634035+00:00",
+    "expires_at": "2026-12-29T15:13:10.634035+00:00"
+  },
+  "203.0.113.77": {
+    "ip": "203.0.113.77",
+    "reason": "SCAN Nikto Web Vulnerability Scanner",
+    "severity": "HIGH",
+    "mode": "DRY_RUN",
+    "command": "netsh advfirewall firewall add rule name=CodeAlpha_NIDS_Block_203.0.113.77 dir=in action=block remoteip=203.0.113.77",
+    "blocked_at": "2026-12-29T14:13:10.640654+00:00",
+    "expires_at": "2026-12-29T15:13:10.640654+00:00"
+  },
+  "198.51.100.88": {
+    "ip": "198.51.100.88",
+    "reason": "ANOMALY SSH Brute-Force Attempt (5 connections in 30s)",
+    "severity": "CRITICAL",
+    "mode": "DRY_RUN",
+    "command": "netsh advfirewall firewall add rule name=CodeAlpha_NIDS_Block_198.51.100.88 dir=in action=block remoteip=198.51.100.88",
+    "blocked_at": "2026-12-29T14:13:10.655688+00:00",
+    "expires_at": "2026-12-29T15:13:10.655688+00:00"
+  },
+  "203.0.113.199": {
+    "ip": "203.0.113.199",
+    "reason": "ANOMALY Possible DNS Tunneling (len=55, entropy=3.95)",
+    "severity": "HIGH",
+    "mode": "DRY_RUN",
+    "command": "netsh advfirewall firewall add rule name=CodeAlpha_NIDS_Block_203.0.113.199 dir=in action=block remoteip=203.0.113.199",
+    "blocked_at": "2026-12-29T14:13:10.661903+00:00",
+    "expires_at": "2026-12-29T15:13:10.661903+00:00"
+  }
+}
